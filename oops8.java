@@ -7,16 +7,19 @@ class Car {
 
     }
 
-    Car(String brand, int price) {
-        this.brand = brand;
-        this.price = price;
+    Car() {
 
     }
 }
 public class oops8 {
     public static void main(String args[]) {
-        Car c1 = new Car("Scorpio", 300000);
-        Car c2 = new Car("BMW", 5000000);
+        Car c1 = new Car();
+        c1.brand = "Thar";
+        c1.price = 40000000;
+
+        Car c2 = new Car();
+        c2.brand = "BMW";
+        c2.price = 50000000;
 
         c1.carDetails();
         c2.carDetails();
