@@ -5,7 +5,7 @@ class Student {
 
     // method overloading
     void Display(String name) {
-        System.out.print ("Name : " + this.name);
+        System.out.println("Name : " + this.name);
     }
 
     //Method Overloading
