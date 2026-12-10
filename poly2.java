@@ -3,30 +3,37 @@ class Student {
     int age;
     double marks;
 
+    // method overloading
     void Display(String name) {
         System.out.print ("Name : " + this.name);
     }
 
+    //Method Overloading
     void Display(String name, int age) {
         System.out.println("Name : " + this.name);
         System.out.println("Age : " + this.age);
     }
 
+    // Method overloading
     void Display(String name, int age, double marks) {
         System.out.println("Name : " + this.name);
         System.out.println("Age : " + this.age);
         System.out.println("Marks : " + this.marks);
     }
 
+    // Constructor Overloading
     Student(String name) {
        this.name = name;
     }
 
+    // Constructor overloading
     Student(String name, int age) {
         this.name = name;
         this.age = age; 
     }
 
+
+    // Constructor overloading
     Student(String name, int age, double marks) {
         this.name = name;
         this.age = age;
